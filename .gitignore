@@ -1,0 +1,36 @@
+# Python leftovers
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Assembler / linker output
+*.obj
+*.OBJ
+*.exe
+*.EXE
+*.com
+*.COM
+*.lst
+*.LST
+*.map
+*.MAP
+*.crf
+*.CRF
+
+# EMU8086 local files
+*.bin
+*.BIN
+*.~asm
+*.bak
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.iml
+
+# Logs and temp
+*.log
+*.tmp
